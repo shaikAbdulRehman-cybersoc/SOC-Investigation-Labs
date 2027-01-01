@@ -1,4 +1,4 @@
-# Case 06 — Data Leakage and Malicious Browser Extension
+# Case 07 — Data Leakage and Malicious Browser Extension
 
 ## Incident Overview
 
