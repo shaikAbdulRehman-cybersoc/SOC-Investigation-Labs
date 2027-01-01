@@ -9,6 +9,7 @@ This repository documents my practical training in alert triage, log correlation
 | [01 — Phishing Email Investigation](01-Phishing-Email-Investigation/README.md) | SOC282 | Medium | True Positive |
 | [02 — Malware Investigation](02-Malware-Investigation/README.md) | SOC153 | Medium | True Positive |
 | [03 — RDP Brute Force Investigation](03-RDP-Brute-Force-Investigation/README.md) | SOC176 | Medium | True Positive |
+| [04 — SQL Injection Investigation](04-Web-Attack-Investigation/README.md) | SOC127 | High | True Positive |
 
 ## Phishing Analysis — SOC L1 Workflow
 
