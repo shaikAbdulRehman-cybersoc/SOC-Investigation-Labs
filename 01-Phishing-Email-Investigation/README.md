@@ -35,3 +35,6 @@ I learned that an Allowed device action means the email was delivered. Delivery 
 
 ## Limitations
 This case study is based on my closed-alert review. Full email headers, URL reputation results and endpoint telemetry were not available during the documentation review. Recommended response actions are not claimed as completed.
+
+## Screenshot Evidence
+![SOC282 closed alert and verdict](alert-evidence.png)
