@@ -4,11 +4,10 @@ Hands-on SOC investigation portfolio by **Shaik Abdul Rehman**, CompTIA Security
 
 This repository documents my practical training in alert triage, log correlation, threat intelligence, incident analysis and evidence-based reporting. All investigations take place in authorized training environments.
 
-## Investigation Index
-
 | Case | Alert | Severity | Verdict |
 |---|---|---|---|
 | [01 — Phishing Email Investigation](01-Phishing-Email-Investigation/README.md) | SOC282 | Medium | True Positive |
+| [02 — Malware Investigation](02-Malware-Investigation/README.md) | SOC153 | Medium | True Positive |
 
 ## Phishing Analysis — SOC L1 Workflow
 
