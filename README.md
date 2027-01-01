@@ -11,8 +11,9 @@ This repository documents my practical training in alert triage, log correlation
 | [03 — RDP Brute Force Investigation](03-RDP-Brute-Force-Investigation/README.md) | SOC176 | Medium | True Positive |
 | [04 — SQL Injection Investigation](04-Web-Attack-Investigation/README.md) | SOC127 | High | True Positive |
 | [05 — Privilege Escalation Investigation](05-Privilege-Escalation-Investigation/README.md) | SOC335 | Medium | True Positive |
-| [06 — Data Leakage Investigation](07-Data-Leakage-Investigation/README.md) | SOC202 | High | True Positive |
-| [07 — Ransomware Investigation](06-Ransomware-Investigation/README.md) | Challenge | N/A | Completed (100%) |
+| [06 — Ransomware Investigation](06-Ransomware-Investigation/README.md) | Challenge | N/A | Completed (100%) |
+| [07 — Data Leakage Investigation](07-Data-Leakage-Investigation/README.md) | SOC202 | High | True Positive |
+
 
 ## Phishing Analysis — SOC L1 Workflow
 
